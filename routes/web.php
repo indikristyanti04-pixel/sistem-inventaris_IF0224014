@@ -24,7 +24,7 @@ Route::middleware('auth')->group(function () {
 });
 
 // ============ ROUTE UNTUK SEMUA USER (READ) ============
-Route::middleware(['auth'])->group(function () {
+Route::middleware(['auth'])->group(function () { 
     // Barang - semua user bisa lihat
     Route::get('/barang', [BarangController::class, 'index'])->name('barang.index');
     Route::get('/barang-data', [BarangController::class, 'getData'])->name('barang.data');
